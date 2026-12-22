@@ -1,0 +1,28 @@
+[package]
+name = "asciify"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+description = "ASCIIfy live ASCII wallpaper worker"
+
+[[bin]]
+name = "asciify"
+path = "src/main.rs"
+
+[dependencies]
+anyhow.workspace = true
+asciify-core.workspace = true
+asciify-media.workspace = true
+asciify-render.workspace = true
+asciify-win.workspace = true
+eframe.workspace = true
+gif.workspace = true
+image.workspace = true
+rfd.workspace = true
+raw-window-handle = "0.6"
+serde.workspace = true
+serde_json.workspace = true
+tempfile = "3"
+tray-icon.workspace = true
+windows = { workspace = true, features = ["Win32_Media_Audio", "Win32_System_Com_StructuredStorage", "Win32_System_Variant"] }

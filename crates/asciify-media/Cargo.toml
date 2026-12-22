@@ -1,0 +1,22 @@
+[package]
+name = "asciify-media"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+description = "Streaming image, GIF and H.264 Media Foundation frame sources for ASCIIfy"
+
+[dependencies]
+anyhow.workspace = true
+gif.workspace = true
+image.workspace = true
+windows = { workspace = true, features = [
+    "Win32_Graphics_Direct3D",
+    "Win32_Graphics_Direct3D11",
+    "Win32_Graphics_Dxgi",
+    "Win32_Graphics_Dxgi_Common",
+    "Win32_Media_MediaFoundation",
+    "Win32_System_Com",
+    "Win32_System_Com_StructuredStorage",
+    "Win32_System_Variant",
+] }
